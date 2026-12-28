@@ -214,3 +214,10 @@ We do **not** claim to outperform Grok / xAI, OpenAI, Google Gemini, or any big 
 - **If a platform changes its API:** If a model provider changes its API: update the endpoint / model name in config.example.json, keep your key in an environment variable, never in code, and re-run --demo. Demo mode and the Ollama (local) path need no key and keep working even if a provider changes. See OPEN_MODELS.md for current open models.
 - **No API keys included:** No key, token, password or account is included in this product. Any live connection needs the buyer's own key/token, kept in an environment variable or in their own config file — never in the code, and never shared.
 - **What stays working:** The offline demo needs nothing from the internet and no account, so it keeps working even if a platform, a model provider or a browser changes. That is the part to re-test first.
+
+
+## New specifications v1000.0 (28 Dec 2026)
+- Local/offline-first and privacy where relevant; honest demo/starter limits — no fake live, real-money, carrier, military or audited claims.
+- How to use: follow this README's setup steps on your own machine; keep credentials in your own config, never commit secrets.
+- Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
+- © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
