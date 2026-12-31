@@ -1,6 +1,6 @@
-# Xgo Open AI — Open-Source AI Assistant Starter
+# Xgo Open AI — Local/Open-Model AI Assistant Starter
 
-**Price: US$49 one-off — By Joel Garland — Xgo AI**
+**Price: US$49 subscription — By Joel Garland — Xgo AI**
 
 A simple personal AI assistant template that uses **open models** — models
 you can run on your own computer, or connect through an OpenAI-compatible
@@ -157,7 +157,7 @@ unchanged.
 Honest limits: this starter does **not** beat Gemini on raw
 capability, model size, or scale. Gemini is a far bigger system.
 Xgo wins on being small, simple, readable, and yours — an offline
-demo, a one-off price, no subscription, and the choice of local open
+demo, a subscription price, subscription only, and the choice of local open
 models, any OpenAI-compatible endpoint, or Gemini with your own key.
 Live Gemini answers cost whatever Google charges under your account,
 and they need the internet.
@@ -189,6 +189,8 @@ and they need the internet.
 - `config.example.json` — example config (endpoint, model, temperature).
   Copy it to `config.json` and edit it. **No real keys in it.**
 
+Also included in this package: `.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODEOWNERS` · `CODE_OF_CONDUCT.md` · `CONTRIBUTING.md` · `LICENSE` · `PRIVACY.md` · `SECURITY.md` · `SUPPORT.md` · `test.js` — support, privacy, security, licence and GitHub permission files where shown. Ask first / pull request only / only moelzy merges; never send passwords, card details or codes.
+
 ## Buyer needs
 
 - A computer with Python 3.8+.
@@ -199,7 +201,7 @@ and they need the internet.
 ## How Xgo compares with the big platforms — honestly
 
 - **Simple:** single-file or standard-library code a buyer can read, edit, and run on their own computer. No hidden service, no black box, no 100-file install.
-- **Offline demo, no subscription:** the demo runs with no account, no API key, and no internet connection. One-off price, no monthly fee, no per-message bill.
+- **Offline demo, subscription only:** the demo runs with no account, no API key, and no internet connection. Subscription only — no one-off purchase and no per-message bill from Xgo; cancel any time through Stripe (or PayPal once live).
 - **Yours to keep:** the files are the buyer's to run and change. No account to be locked out of, no platform change that takes a feature away overnight.
 - **Honest limits, in writing:** every pack says what it does not do.
 
@@ -221,3 +223,23 @@ We do **not** claim to outperform Grok / xAI, OpenAI, Google Gemini, or any big 
 - How to use: follow this README's setup steps on your own machine; keep credentials in your own config, never commit secrets.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+See `PRIVACY.md` for what stays on your device, the external checkout/link rules, and the honest demo/starter limits (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo Open AI uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `the package picture pack`. Image: AI-generated realistic picture — not a photograph. Honest limits: Demo / offline (default) — canned replies, no key, no network.
